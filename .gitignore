@@ -1,0 +1,25 @@
+# Compiled files and build outputs
+*.class
+out/
+out-test/
+target/
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Local secrets & database credentials (never commit!)
+.env
+config/database.properties
+
+# Generated runtime exports & backups
+exports/
+*.csv
+*.dat
+*.ser
+statement_*.txt
+sources.txt
